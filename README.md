@@ -1,4 +1,4 @@
-# WaSocket - Bails
+# WaSocket - Baileys
 
 Librería de WhatsApp Web para Node.js, basada en Baileys. Mantenida por [StellarsWa](https://github.com/StellarsWa).
 
